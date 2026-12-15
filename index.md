@@ -1,12 +1,12 @@
 ---
 layout: single
 author_profile: true
-description: "Homepage of Aniruddhan Ganesaraman, PhD student in Statistics and Operations Research at UNC Chapel Hill, working on precision medicine, causal inference, and adaptive policy learning."
+description: "Homepage of Aniruddhan Ganesaraman, PhD candidate in Statistics and Operations Research at UNC Chapel Hill, working on precision medicine, causal inference, and adaptive policy learning."
 ---
 
 Welcome to my homepage! 
 
-I'm Ani, a 3rd year PhD student in the [Department of Statistics and Operations Research](https://stor.unc.edu) at [The University of North Carolina at Chapel Hill](https://www.unc.edu). I am fortunate to be advised by [Prof. Patrick Lopatto](https://lopat.to) and [Prof. Michael Kosorok](https://mkosorok.web.unc.edu). My research interests include **precision medicine**, **causal inference**, and **adaptive policy learning**. 
+I'm Ani, a 3rd year PhD candidate in the [Department of Statistics and Operations Research](https://stor.unc.edu) at [The University of North Carolina at Chapel Hill](https://www.unc.edu). I am advised by [Prof. Patrick Lopatto](https://lopat.to) and [Prof. Michael Kosorok](https://mkosorok.web.unc.edu). My research interests include **precision medicine**, **causal inference**, and **adaptive policy learning**. 
 
 I completed my M.S. in Statistics, Analytics, and Data Science in May 2026 at [UNC Chapel Hill](https://www.unc.edu) under [Prof. Vidyadhar Kulkarni](https://vkulkarn.web.unc.edu), with a thesis on *Data-Driven Block Replacement Scheduling* ([arXiv](https://arxiv.org/abs/2607.15229)). Before UNC, I completed my Master of Statistics (M.Stat.) in May 2024 from [Indian Statistical Institute, Kolkata, India](https://www.isical.ac.in/index) and my undergraduate in Mathematics and Computer Science in May 2022 from [Chennai Mathematical Institute, Chennai, India](https://www.cmi.ac.in). My CV is available as a <a href="/assets/files/cv/CV_OnePage_Aniruddhan_Ganesaraman.pdf" target="_blank">one-page version</a> and a <a href="/assets/files/cv/Full_CV_Aniruddhan_Ganesaraman.pdf" target="_blank">full version</a>.
 
@@ -19,7 +19,21 @@ I completed my M.S. in Statistics, Analytics, and Data Science in May 2026 at [U
 
 <div class="recent-news-scroll" markdown="1">
 
-- **05 Oct 2026** - Selected as one of 10 university-wide finalists in the [Three Minute Thesis (3MT) 2026](https://gradschool.unc.edu/professional-development/programs/three-minute-thesis/) competition hosted by the [UNC Graduate School](https://gradschool.unc.edu), for my talk *Admitted, and still waiting...*. [[Announcement](https://gradschool.unc.edu/2026/10/3mt-finalists-2026/)]
+- **10 Dec 2026** — Finished teaching my first full course, [STOR 155: Introduction to Data Models and Inference](/stor155fall2026/), an 8 AM section of 45 students, wrapping up with the final exam.
+
+- **09 Dec 2026** — Gave a talk on *Online V-Learning with Adaptive Longitudinal Data* (joint work with [Michael R. Kosorok](https://mkosorok.web.unc.edu)) at the [StatFin Joint Research Meeting 2026](https://statfin.cmi.ac.in/ISBIS2026/program.html), held at [Chennai Mathematical Institute](https://www.cmi.ac.in). [[Slides](/assets/files/talks/Online_V_Learning_StatFin2026.pdf)]
+
+- **03 Dec 2026** — Passed my thesis proposal, *Causal Targets in Complex Settings*, and am now officially a PhD candidate!
+
+- **30 Nov 2026** — Abstract *Online V Learning with Deterministic Batch Sizes* chosen for presentation at the [2027 American Causal Inference Conference (ACIC)](https://sci-info.org/) (Pittsburgh, PA, Feb 09 – 11, 2027).
+
+- **24 Nov 2026** — Posted *Online V-Learning with Adaptive Longitudinal Data*, joint work with [Michael R. Kosorok](https://mkosorok.web.unc.edu), on [arXiv](http://arxiv.org/abs/2611.32947).
+
+- **03 Nov 2026** — Presented *Data Driven Block Replacement Scheduling*, joint work with [Vidyadhar Kulkarni](https://vkulkarn.web.unc.edu), at the [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) (San Francisco, CA) in the session *In Honor of the Retirement of Prof. Vidyadhar G. Kulkarni: Stochastic Models and Their Impact on Service Operations*.
+
+- **20 Oct 2026** — Won the *People's Choice Award* at the [Three Minute Thesis (3MT) 2026](https://gradschool.unc.edu/professional-development/programs/three-minute-thesis/) finals, hosted by the [UNC Graduate School](https://gradschool.unc.edu), for my talk *Shortening waits in the ER: Getting admitted patients to a bed sooner*. [[Article](https://gradschool.unc.edu/2026/10/180-seconds-to-make-people-care/)] [[Slide](/assets/files/talks/3MT_2026_Slide.pdf)]
+
+- **05 Oct 2026** - Selected as one of 10 university-wide finalists in the [Three Minute Thesis (3MT) 2026](https://gradschool.unc.edu/professional-development/programs/three-minute-thesis/) competition hosted by the [UNC Graduate School](https://gradschool.unc.edu), for my talk *Shortening waits in the ER: Getting admitted patients to a bed sooner*. [[Announcement](https://gradschool.unc.edu/2026/10/3mt-finalists-2026/)] [[Slide](/assets/files/talks/3MT_2026_Slide.pdf)]
 
 - **24 Sep 2026** - Won second place in the poster competition at [Data Science Day 2026](https://sdis.unc.edu/event/data-science-day-2026/), hosted by the [School of Data and Information Sciences (SDIS)](https://sdis.unc.edu) at UNC Chapel Hill, for my work on "Proactive Inpatient Bed Requests for Emergency Department Admissions" (joint work with [Qian Cheng](https://www.linkedin.com/in/qian-cheng-552978147/), [Nilay Tanik Argon](https://nta.web.unc.edu), and [Serhan Ziya](https://ziya.web.unc.edu)). [[Poster](/assets/files/posters/ED_Boarding.pdf)]
 

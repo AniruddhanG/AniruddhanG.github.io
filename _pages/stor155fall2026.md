@@ -81,7 +81,7 @@ This course will enable you to:
 | Comprehension Checks | Every class | [CC Answers](/assets/files/stor155fall2026/exams/CC_Answers.pdf) |
 | Midterm 1 | 24 Sep '26 (Th) | [Practice](/assets/files/stor155fall2026/exams/Midterm1_Practice.pdf), [Midterm 1](/assets/files/stor155fall2026/exams/Midterm1.pdf) |
 | Midterm 2 | 05 Nov '26 (Th) | [Practice](/assets/files/stor155fall2026/exams/Midterm2_Practice.pdf), [Midterm 2](/assets/files/stor155fall2026/exams/Midterm2.pdf) |
-| Final | 10 Dec '26 (Th) | [Practice](/assets/files/stor155fall2026/exams/Final_Practice.pdf), [Final](/assets/files/stor155fall2026/exams/Final.pdf) |
+| Final | 10 Dec '26 (Th) | [Practice](/assets/files/stor155fall2026/exams/Final_Practice.pdf), [Summary Sheet](/assets/files/stor155fall2026/exams/Summary_Sheet.pdf), [Final](/assets/files/stor155fall2026/exams/Final.pdf) |
 {: .centered-table}
 
 ---
@@ -122,7 +122,7 @@ Each class's topic below is hyperlinked to that day's slides once they're posted
 | 24 | Th | 19 Nov | [Hypothesis Testing for Proportions](/assets/files/stor155fall2026/slides/class24.pdf) |
 | 25 | Tu | 24 Nov | [Inference for Means](/assets/files/stor155fall2026/slides/class25.pdf) |
 | - | Th | 26 Nov | *No class, Thanksgiving break* |
-| 26 | Tu | 01 Dec | [Cumulative Practice Problems](/assets/files/stor155fall2026/slides/class26.pdf) |
+| 26 | Tu | 01 Dec | [Review of Inference](/assets/files/stor155fall2026/slides/class26.pdf) |
 | | Th | 10 Dec | **Final Exam** |
 
 <style>

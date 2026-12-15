@@ -5,7 +5,7 @@ search: true
 toc: true
 toc_label: "On this page"
 toc_sticky: true
-description: "Research interests, papers, and course projects of Aniruddhan Ganesaraman, PhD student in Statistics & Operations Research at UNC Chapel Hill, focused on precision medicine, causal inference, and adaptive policy learning."
+description: "Research interests, papers, and course projects of Aniruddhan Ganesaraman, PhD candidate in Statistics & Operations Research at UNC Chapel Hill, focused on precision medicine, causal inference, and adaptive policy learning."
 ---
 
 ## Research Interests
@@ -16,7 +16,35 @@ Current projects include work on **adaptive treatment policies** using online le
 
 ## Papers & Preprints
 
-<ol class="submitted-papers" reversed start="4">
+<ol class="submitted-papers" reversed start="5">
+
+<li markdown="1">
+
+*Online V-Learning with Adaptive Longitudinal Data*, joint work with [Michael R. Kosorok](https://mkosorok.web.unc.edu) — preprint.
+
+<div class="paper-links">
+<a class="paper-box" href="http://arxiv.org/abs/2611.32947" target="_blank" rel="noopener">arXiv ↗</a>
+<button type="button" class="paper-box" aria-expanded="false" aria-controls="abstract-box-online-vlearning" onclick="toggleBox('abstract-box-online-vlearning', this)">Abstract</button>
+<button type="button" class="paper-box" aria-expanded="false" aria-controls="bibtex-box-online-vlearning" onclick="toggleBox('bibtex-box-online-vlearning', this)">BibTeX</button>
+</div>
+
+<div id="abstract-box-online-vlearning" class="content-box" style="display:none;">
+<p>Reinforcement learning methods for estimating optimal dynamic treatment regimes are increasingly applied in mobile health (mHealth), where treatment decisions are made continually. Luckett et al. (2020) proposed V-learning, which estimates an optimal policy from offline trajectories. In practice, mHealth policies are updated online. Batch updating, in which the policy is re-estimated after each block of new data, is a tractable middle ground between offline learning and updating after every observation. However, because each batch's treatment policy is estimated from data pooled across patients in earlier batches, the resulting data are adaptively collected and patient trajectories are dependent, a setting that offline theory does not address. We develop statistical theory for V-learning in this setting with varying, deterministic batch sizes. For each fixed batch, as the number of patients grows, we establish uniform consistency of the estimated value function, consistency of the estimated policy, a functional central limit theorem over the policy class, asymptotic normality of the estimated value of the learned policy, and a consistent variance estimator. To first order, the online procedure performs as well as an oracle that deploys the optimal policy after the first batch. With the number of patients fixed and the number of batches growing, the estimated value function and policy remain consistent under a persistent identifiability condition. In simulations, as the number of patients grows with the number of batches fixed, confidence intervals attain near-nominal coverage under adaptive assignment and the online procedure closely matches the oracle. With a small cohort followed over many batches, the learned policies improve steadily.</p>
+</div>
+
+<div id="bibtex-box-online-vlearning" class="content-box" style="display:none;">
+<pre><code id="bibtex-code-online-vlearning">@unpublished{ganesaraman2026onlinevlearning,
+  author        = {Ganesaraman, Aniruddhan and Kosorok, Michael R.},
+  title         = {Online V-Learning with Adaptive Longitudinal Data},
+  year          = {2026},
+  eprint        = {2611.32947},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.32947}
+}</code></pre>
+<button type="button" class="bibtex-copy-btn" onclick="copyBibtex('bibtex-code-online-vlearning', this)">Copy BibTeX</button>
+</div>
+
+</li>
 
 <li markdown="1">
 
@@ -165,7 +193,9 @@ Early in my PhD, I have made a deliberate effort to attend conferences and works
 
 | Conference / Workshop | Location | Date | Notes |
 |---|---|---|---|
-| [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) | San Francisco, CA | Nov 2026 | *Upcoming* — Invited speaker, MSOM Service Operations session honoring [Prof. Vidyadhar Kulkarni's](https://vkulkarn.web.unc.edu) retirement; presenting *Data Driven Block Replacement Scheduling* with [Vidyadhar Kulkarni](https://vkulkarn.web.unc.edu) |
+| [American Causal Inference Conference (ACIC) 2027](https://sci-info.org/) | Pittsburgh, PA | Feb 2027 | *Upcoming* — Presenting *Online V Learning with Deterministic Batch Sizes* with [Michael R. Kosorok](https://mkosorok.web.unc.edu) |
+| [StatFin Joint Research Meeting 2026](https://statfin.cmi.ac.in/ISBIS2026/program.html) | Chennai, India | Dec 2026 | Presented talk on *Online V-Learning with Adaptive Longitudinal Data* with [Michael R. Kosorok](https://mkosorok.web.unc.edu) [[Slides](/assets/files/talks/Online_V_Learning_StatFin2026.pdf)]; held at [Chennai Mathematical Institute](https://www.cmi.ac.in) |
+| [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) | San Francisco, CA | Nov 2026 | Invited speaker in the session *In Honor of the Retirement of Prof. Vidyadhar G. Kulkarni: Stochastic Models and Their Impact on Service Operations*; presented *Data Driven Block Replacement Scheduling* with [Vidyadhar Kulkarni](https://vkulkarn.web.unc.edu) |
 | [2026 NC Triangle Research Regional Exchange](https://ncanalytics.informs.org) | Raleigh, NC | Sep 2026 | Presented by [Serhan Ziya](https://ziya.web.unc.edu) on our joint work, *Proactive Inpatient Bed Requests for Emergency Department Admissions*, with [Qian Cheng](https://www.linkedin.com/in/qian-cheng-552978147/) and [Nilay Tanik Argon](https://nta.web.unc.edu) |
 | [Data Science Day 2026](https://sdis.unc.edu/event/data-science-day-2026/) | Chapel Hill, NC | Sep 2026 | Presented poster on *Proactive Inpatient Bed Requests for Emergency Department Admissions* with [Qian Cheng](https://www.linkedin.com/in/qian-cheng-552978147/), [Nilay Tanik Argon](https://nta.web.unc.edu), and [Serhan Ziya](https://ziya.web.unc.edu) [[Poster](/assets/files/posters/ED_Boarding.pdf)]; awarded second place in the poster competition |
 | [YinzOR 2026 Student Conference](https://yinzor.cmuinforms.org) | Pittsburgh, PA | Aug 2026 | Presented poster on *Proactive Inpatient Bed Request Policies for Emergency Departments* with [Qian Cheng](https://www.linkedin.com/in/qian-cheng-552978147/), [Nilay Tanik Argon](https://nta.web.unc.edu), and [Serhan Ziya](https://ziya.web.unc.edu) [[Poster](/assets/files/posters/ED_Boarding.pdf)]; awarded first place in the poster competition; organized by the [CMU INFORMS Student Chapter](https://cmuinforms.org) at [Carnegie Mellon University's](https://www.cmu.edu) [Tepper School of Business](https://www.cmu.edu/tepper) |

@@ -2,7 +2,7 @@
 title: "CV"
 permalink: /cv/
 search: true
-description: "Curriculum vitae of Aniruddhan Ganesaraman, PhD student in Statistics and Operations Research at UNC Chapel Hill."
+description: "Curriculum vitae of Aniruddhan Ganesaraman, PhD candidate in Statistics and Operations Research at UNC Chapel Hill."
 ---
 
 My CV is available in two versions:
