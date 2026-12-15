@@ -78,9 +78,10 @@ This course will enable you to:
 
 | Exam | Date | Materials |
 |---|---|---|
-| Midterm 1 | 24 Sep '26 (Th) | [Practice Problem Set](/assets/files/stor155fall2026/exams/MT1_Practice.pdf), [Midterm 1 Solutions](/assets/files/stor155fall2026/exams/MT1_Solutions.pdf) |
-| Midterm 2 | 05 Nov '26 (Th) | |
-| Final | 10 Dec '26 (Th), 16:00-19:00 | |
+| Comprehension Checks | Every class | [CC Answers](/assets/files/stor155fall2026/exams/CC_Answers.pdf) |
+| Midterm 1 | 24 Sep '26 (Th) | [Practice](/assets/files/stor155fall2026/exams/Midterm1_Practice.pdf), [Midterm 1](/assets/files/stor155fall2026/exams/Midterm1.pdf) |
+| Midterm 2 | 05 Nov '26 (Th) | [Practice](/assets/files/stor155fall2026/exams/Midterm2_Practice.pdf), [Midterm 2](/assets/files/stor155fall2026/exams/Midterm2.pdf) |
+| Final | 10 Dec '26 (Th) | [Practice](/assets/files/stor155fall2026/exams/Final_Practice.pdf), [Final](/assets/files/stor155fall2026/exams/Final.pdf) |
 {: .centered-table}
 
 ---
@@ -89,40 +90,40 @@ This course will enable you to:
 
 Each class's topic below is hyperlinked to that day's slides once they're posted. 
 
-| Class | Day | Date | Topic(s) | Reference |
-|---|---|---|---|---|
-| 1 | Tu | 18 Aug | [Introduction and Case Study, Data Basics](/assets/files/stor155fall2026/slides/class01.pdf) | 1.1, 1.2 |
-| 2 | Th | 20 Aug | [Data Basics](/assets/files/stor155fall2026/slides/class02.pdf) | 1.2 |
-| 3 | Tu | 25 Aug | [Data Collection and Sampling Strategies, Experiments](/assets/files/stor155fall2026/slides/class03.pdf) | 1.3, 1.4 |
-| 4 | Th | 27 Aug | [Numerical Data](/assets/files/stor155fall2026/slides/class04.pdf) | 1.4, 2.1 |
-| 5 | Tu | 01 Sep | [Visualizing Data](/assets/files/stor155fall2026/slides/class05.pdf) | 2.1, 2.2 |
-| 6 | Th | 03 Sep | [Correlation](/assets/files/stor155fall2026/slides/class06.pdf) | 8.1 |
-| 7 | Tu | 08 Sep | [Linear Regression I](/assets/files/stor155fall2026/slides/class07.pdf) | 8.1, 8.2 |
-| 8 | Th | 10 Sep | [Linear Regression II](/assets/files/stor155fall2026/slides/class08.pdf) | 8.2 |
-| 9 | Tu | 15 Sep | [Basic Probability](/assets/files/stor155fall2026/slides/class09.pdf) | 3.1 |
-| 10 | Th | 17 Sep | [Conditional Probability](/assets/files/stor155fall2026/slides/class10.pdf) | 3.1 |
-| 11 | Tu | 22 Sep | [Bayes' Theorem, Random Variables](/assets/files/stor155fall2026/slides/class11.pdf) | 3.2 |
-| 12 | Th | 24 Sep | **Review for Midterm 1, Midterm 1 (evening)** | |
-| 13 | Tu | 29 Sep | [Expectation and Variance](/assets/files/stor155fall2026/slides/class13.pdf) | 3.2 |
-| 14 | Th | 01 Oct | [Continuous Random Variables](/assets/files/stor155fall2026/slides/class14.pdf) | 3.4 |
-| - | Tu | 06 Oct | *No class, Well-being day* | |
-| 15 | Th | 08 Oct | [Random Variables, Density Curves](/assets/files/stor155fall2026/slides/class15.pdf) | 3.4, 3.5 |
-| 16 | Tu | 13 Oct | [Normal Distribution](/assets/files/stor155fall2026/slides/class16.pdf) | 4.1 |
-| - | Th | 15 Oct | *No class, Fall break* | |
-| 17 | Tu | 20 Oct | [Normal Distribution, Bernoulli Distribution](/assets/files/stor155fall2026/slides/class17.pdf) | 4.1, 4.2 |
-| 18 | Th | 22 Oct | [Binomial Distribution](/assets/files/stor155fall2026/slides/class18.pdf) | 4.3 |
-| 19 | Tu | 27 Oct | [Binomial Distribution, Introduction to Inference](/assets/files/stor155fall2026/slides/class19.pdf) | 4.3, 5.1 |
-| 20 | Th | 29 Oct | [Introduction to Inference, Confidence Intervals for Proportions](/assets/files/stor155fall2026/slides/class20.pdf) | 5.1, 5.2 |
-| 21 | Tu | 03 Nov | [Confidence Intervals for Proportions](/assets/files/stor155fall2026/slides/class21.pdf) | 5.2 |
-| 22 | Th | 05 Nov | **Review for Midterm 2, Midterm 2 (evening)** | |
-| 23 | Tu | 10 Nov | [Hypothesis Tests for Proportions](/assets/files/stor155fall2026/slides/class23.pdf) | 5.3 |
-| 24 | Th | 12 Nov | [Hypothesis Tests for Proportions](/assets/files/stor155fall2026/slides/class24.pdf) | 5.3 |
-| 25 | Tu | 17 Nov | [Inference for a Difference of Proportions](/assets/files/stor155fall2026/slides/class25.pdf) | 6.2 |
-| 26 | Th | 20 Nov | [Inference for Means, t-Distribution](/assets/files/stor155fall2026/slides/class26.pdf) | 7.1 |
-| 27 | Tu | 24 Nov | [Inference for Means, t-Distribution, Paired Data](/assets/files/stor155fall2026/slides/class27.pdf) | 7.1, 7.2 |
-| - | Th | 26 Nov | *No class, Thanksgiving break* | |
-| 28 | Tu | 01 Dec | [Inference for Paired Data, Difference of Means](/assets/files/stor155fall2026/slides/class28.pdf) | 7.2, 7.3 |
-| | Th | 10 Dec | **Final Exam** | Cumulative |
+| Class | Day | Date | Topic(s) |
+|---|---|---|---|
+| 1 | Tu | 18 Aug | [Introduction and Case Study, Data Basics](/assets/files/stor155fall2026/slides/class01.pdf) |
+| 2 | Th | 20 Aug | [Data Basics](/assets/files/stor155fall2026/slides/class02.pdf) |
+| 3 | Tu | 25 Aug | [Data Collection and Sampling Strategies, Experiments](/assets/files/stor155fall2026/slides/class03.pdf) |
+| 4 | Th | 27 Aug | [Numerical Data](/assets/files/stor155fall2026/slides/class04.pdf) |
+| 5 | Tu | 01 Sep | [Visualizing Data](/assets/files/stor155fall2026/slides/class05.pdf) |
+| 6 | Th | 03 Sep | [Correlation](/assets/files/stor155fall2026/slides/class06.pdf) |
+| 7 | Tu | 08 Sep | [Linear Regression I](/assets/files/stor155fall2026/slides/class07.pdf) |
+| 8 | Th | 10 Sep | [Linear Regression II](/assets/files/stor155fall2026/slides/class08.pdf) |
+| 9 | Tu | 15 Sep | [Basic Probability](/assets/files/stor155fall2026/slides/class09.pdf) |
+| 10 | Th | 17 Sep | [Conditional Probability](/assets/files/stor155fall2026/slides/class10.pdf) |
+| 11 | Tu | 22 Sep | [Bayes' Theorem, Random Variables](/assets/files/stor155fall2026/slides/class11.pdf) |
+| | Th | 24 Sep | **Review for Midterm 1, Midterm 1** |
+| 12 | Tu | 29 Sep | [Expectation & Variance](/assets/files/stor155fall2026/slides/class12.pdf) |
+| 13 | Th | 01 Oct | [Expectation & Variance](/assets/files/stor155fall2026/slides/class13.pdf) |
+| - | Tu | 06 Oct | *No class, Well-being day* |
+| 14 | Th | 08 Oct | [Bernoulli & Binomial Distribution](/assets/files/stor155fall2026/slides/class14.pdf) |
+| 15 | Tu | 13 Oct | [Probability Practice Problems](/assets/files/stor155fall2026/slides/class15.pdf) |
+| - | Th | 15 Oct | *No class, Fall break* |
+| 16 | Tu | 20 Oct | [Binomial Distribution](/assets/files/stor155fall2026/slides/class16.pdf) |
+| 17 | Th | 22 Oct | [Normal Distribution](/assets/files/stor155fall2026/slides/class17.pdf) |
+| 18 | Tu | 27 Oct | [Normal Distribution](/assets/files/stor155fall2026/slides/class18.pdf) |
+| 19 | Th | 29 Oct | [Normal Distribution](/assets/files/stor155fall2026/slides/class19.pdf) |
+| 20 | Tu | 03 Nov | [Introduction to Statistical Inference](/assets/files/stor155fall2026/slides/class20.pdf) |
+| | Th | 05 Nov | **Review for Midterm 2, Midterm 2** |
+| 21 | Tu | 10 Nov | [Confidence Intervals for Proportions](/assets/files/stor155fall2026/slides/class21.pdf) |
+| 22 | Th | 12 Nov | [Confidence Intervals for Proportions](/assets/files/stor155fall2026/slides/class22.pdf) |
+| 23 | Tu | 17 Nov | [Hypothesis Testing for Proportions](/assets/files/stor155fall2026/slides/class23.pdf) |
+| 24 | Th | 19 Nov | [Hypothesis Testing for Proportions](/assets/files/stor155fall2026/slides/class24.pdf) |
+| 25 | Tu | 24 Nov | [Inference for Means](/assets/files/stor155fall2026/slides/class25.pdf) |
+| - | Th | 26 Nov | *No class, Thanksgiving break* |
+| 26 | Tu | 01 Dec | [Cumulative Practice Problems](/assets/files/stor155fall2026/slides/class26.pdf) |
+| | Th | 10 Dec | **Final Exam** |
 
 <style>
 .centered-table { margin-left: auto; margin-right: auto; }

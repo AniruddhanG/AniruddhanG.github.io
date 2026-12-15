@@ -1,1 +1,1 @@
-Drop exam-related files here (e.g. `MT1_Practice.pdf`, `MT1_Solutions.pdf`, `MT2_Practice.pdf`, `MT2_Solutions.pdf`). Add a link in the Exams table on [/stor155fall2026/](/stor155fall2026/).
+Drop exam-related files here, named to match their display labels on [/stor155fall2026/](/stor155fall2026/): `CC_Answers.pdf`, `Midterm1_Practice.pdf`, `Midterm1.pdf`, `Midterm2_Practice.pdf`, `Midterm2.pdf`, `Final_Practice.pdf`, `Final.pdf`.
