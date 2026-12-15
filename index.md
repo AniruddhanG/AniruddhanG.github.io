@@ -10,7 +10,7 @@ I'm Ani, a 3rd year PhD candidate in the [Department of Statistics and Operation
 
 I completed my M.S. in Statistics, Analytics, and Data Science in May 2026 at [UNC Chapel Hill](https://www.unc.edu) under [Prof. Vidyadhar Kulkarni](https://vkulkarn.web.unc.edu), with a thesis on *Data-Driven Block Replacement Scheduling* ([arXiv](https://arxiv.org/abs/2607.15229)). Before UNC, I completed my Master of Statistics (M.Stat.) in May 2024 from [Indian Statistical Institute, Kolkata, India](https://www.isical.ac.in/index) and my undergraduate in Mathematics and Computer Science in May 2022 from [Chennai Mathematical Institute, Chennai, India](https://www.cmi.ac.in). My CV is available as a <a href="/assets/files/cv/CV_OnePage_Aniruddhan_Ganesaraman.pdf" target="_blank">one-page version</a> and a <a href="/assets/files/cv/Full_CV_Aniruddhan_Ganesaraman.pdf" target="_blank">full version</a>.
 
-📢 **Open to Opportunities**: I'm actively seeking internship opportunities and research collaborations involving statistical modeling, policy learning, or causal inference. I would love to [get in touch](mailto:aniruddhan_ganesaraman@unc.edu)!
+📢 **Open to Opportunities**: I'm actively seeking a Summer 2027 internship and research collaborations involving statistical modeling, policy learning, or causal inference. I would love to [get in touch](mailto:aniruddhan_ganesaraman@unc.edu)!
 {: .notice--info}
 
 **Email ID**: aniruddhan_ganesaraman [at] unc [dot] edu, aniruddh.math [at] gmail [dot] com. 

@@ -16,6 +16,8 @@ There is something deeply satisfying about the moment a concept clicks for a stu
 
 ### Lead Instructor
 
+- **Jan '27 – May '27** — I will be the primary instructor of *STOR 305 (Introduction to Decision Analytics)* in the Spring 2027 semester.
+
 - **Aug '26 – Dec '26** — I was the primary instructor of *STOR 155 (Introduction to Data Models and Inference)* in the Fall 2026 semester (an 8 AM section of 45 students), responsible for all lectures, assessments, and course administration. [[Course Website](/stor155fall2026/)]
 
 - **Jun '26 – Aug '26** — Paid tutor for first-year PhD students preparing for the department's *Comprehensive Written Examinations (CWEs)* in Theoretical Statistics and Probability Theory (two separate sections). Led tutorials covering theoretical background, practice problems, and Q&A. 

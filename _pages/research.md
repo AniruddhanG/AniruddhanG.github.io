@@ -12,7 +12,7 @@ description: "Research interests, papers, and course projects of Aniruddhan Gane
 
 My research is at the intersection of precision medicine, causal inference, and adaptive policy learning, with applications in healthcare. I am broadly interested in problems where rigorous statistical thinking can directly inform policy and intervention design.
 
-Current projects include work on **adaptive treatment policies** using online learning in precision medicine, and **causal inference with multiple instruments**, particularly over-identified instrumental variable settings — I'd be happy to discuss either in more depth. Feel free to [reach out](mailto:aniruddhan_ganesaraman@unc.edu), and see the [Recent News](/#recent-news) section on the homepage for the latest updates!
+Current projects include work on **adaptive treatment policies** using online learning in precision medicine (see our preprint [*Online V-Learning with Adaptive Longitudinal Data*](http://arxiv.org/abs/2611.32947)), and **causal inference with multiple instruments**, particularly over-identified instrumental variable settings — I'd be happy to discuss either in more depth. Feel free to [reach out](mailto:aniruddhan_ganesaraman@unc.edu), and see the [Recent News](/#recent-news) section on the homepage for the latest updates!
 
 ## Papers & Preprints
 
