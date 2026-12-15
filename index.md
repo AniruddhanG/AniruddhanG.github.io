@@ -29,7 +29,7 @@ I completed my M.S. in Statistics, Analytics, and Data Science in May 2026 at [U
 
 - **24 Nov 2026** — Posted *Online V-Learning with Adaptive Longitudinal Data*, joint work with [Michael R. Kosorok](https://mkosorok.web.unc.edu), on [arXiv](http://arxiv.org/abs/2611.32947).
 
-- **03 Nov 2026** — Presented *Data Driven Block Replacement Scheduling*, joint work with [Vidyadhar Kulkarni](https://vkulkarn.web.unc.edu), at the [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) (San Francisco, CA) in the session *In Honor of the Retirement of Prof. Vidyadhar G. Kulkarni: Stochastic Models and Their Impact on Service Operations*.
+- **03 Nov 2026** — Presented *Data Driven Block Replacement Scheduling*, joint work with [Vidyadhar Kulkarni](https://vkulkarn.web.unc.edu), at the [INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) (San Francisco, CA) in the session *In Honor of the Retirement of Prof. Vidyadhar G. Kulkarni: Stochastic Models and Their Impact on Service Operations*. [[Slides](/assets/files/talks/Block_Replacement_INFORMS2026.pdf)]
 
 - **20 Oct 2026** — Won the *People's Choice Award* at the [Three Minute Thesis (3MT) 2026](https://gradschool.unc.edu/professional-development/programs/three-minute-thesis/) finals, hosted by the [UNC Graduate School](https://gradschool.unc.edu), for my talk *Shortening waits in the ER: Getting admitted patients to a bed sooner*. [[Article](https://gradschool.unc.edu/2026/10/180-seconds-to-make-people-care/)] [[Slide](/assets/files/talks/3MT_2026_Slide.pdf)]
 
