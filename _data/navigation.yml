@@ -12,7 +12,7 @@ main:
         url: /stor155fall2026/
   - title: "Talks & Outreach"
     url: /talks-and-outreach/
-  - title: "CV"
+  - title: "CV/Resume"
     url: /cv/
     children:
       - title: "Full CV"
@@ -20,4 +20,7 @@ main:
         target: "_blank"
       - title: "One-Page CV"
         url: /assets/files/cv/CV_OnePage_Aniruddhan_Ganesaraman.pdf
+        target: "_blank"
+      - title: "Resume"
+        url: /assets/files/cv/Resume_Aniruddhan_Ganesaraman.pdf
         target: "_blank"
