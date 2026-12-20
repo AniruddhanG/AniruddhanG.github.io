@@ -40,8 +40,6 @@ This course studies operations research decision-making techniques using spreads
 | **Prerequisites** | STOR 155 (Introductory Statistics) |
 | **Course text** | *Introduction to Management Science*, 13th edition, by Bernard W. Taylor (Pearson, 2018) |
 | **Software** | A laptop with Microsoft Excel is required. Please bring it to every class. |
-| **Canvas** | [uncch.instructure.com/courses/141257](https://uncch.instructure.com/courses/141257) |
-| **Anonymous feedback** | [Feedback form](https://forms.gle/rnMeK5PWx5wmanuS8) |
 | **Course format** | In-person lectures unless otherwise advised |
 | **Credit hours** | 3 |
 
@@ -61,7 +59,7 @@ This course studies operations research decision-making techniques using spreads
 
 **Homeworks** will be assigned roughly every week and graded on Gradescope. Many problems will require Microsoft Excel. Work is due at 23:59 on the announced date, and late homework will not be accepted. Your two lowest homework scores will be dropped.
 
-**Quizzes** will be administered via Poll Everywhere in class, roughly every class, and are graded on correctness. You must be in class to get credit. Respond to quizzes at [pollev.com/aniruddhanganesaraman026](https://pollev.com/aniruddhanganesaraman026). Your two lowest quiz scores will be dropped.
+**Quizzes** will be administered via Poll Everywhere in class, roughly every class, and are graded on correctness. You must be in class to get credit. Your two lowest quiz scores will be dropped.
 
 ---
 
