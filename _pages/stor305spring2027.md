@@ -61,7 +61,7 @@ This course studies operations research decision-making techniques using spreads
 
 **Homeworks** will be assigned roughly every week and graded on Gradescope. Many problems will require Microsoft Excel. Work is due at 23:59 on the announced date, and late homework will not be accepted. Your two lowest homework scores will be dropped.
 
-**Quizzes** will be administered via Poll Everywhere in class, roughly every class, and are graded on correctness. You must be in class to get credit.
+**Quizzes** will be administered via Poll Everywhere in class, roughly every class, and are graded on correctness. You must be in class to get credit. Respond to quizzes at [pollev.com/aniruddhanganesaraman026](https://pollev.com/aniruddhanganesaraman026). Your two lowest quiz scores will be dropped.
 
 ---
 
