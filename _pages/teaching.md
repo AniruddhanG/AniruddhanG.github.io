@@ -16,7 +16,7 @@ There is something deeply satisfying about the moment a concept clicks for a stu
 
 ### Lead Instructor
 
-- **Jan '27 – May '27** — I will be the primary instructor of *STOR 305 (Introduction to Decision Analytics)* in the Spring 2027 semester.
+- **Jan '27 – May '27** — I will be the primary instructor of *STOR 305 (Introduction to Decision Analytics)* in the Spring 2027 semester. [[Course Website](/stor305spring2027/)]
 
 - **Aug '26 – Dec '26** — I was the primary instructor of *STOR 155 (Introduction to Data Models and Inference)* in the Fall 2026 semester (an 8 AM section of 45 students), responsible for all lectures, assessments, and course administration. [[Course Website](/stor155fall2026/)]
 

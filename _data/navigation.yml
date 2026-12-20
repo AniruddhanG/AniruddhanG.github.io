@@ -8,6 +8,8 @@ main:
   - title: "Teaching"
     url: /teaching/
     children:
+      - title: "STOR 305 (Spring 2027)"
+        url: /stor305spring2027/
       - title: "STOR 155 (Fall 2026)"
         url: /stor155fall2026/
   - title: "Talks & Outreach"
