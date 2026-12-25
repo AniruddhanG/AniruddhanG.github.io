@@ -19,6 +19,8 @@ I completed my M.S. in Statistics, Analytics, and Data Science in May 2026 at [U
 
 <div class="recent-news-scroll" markdown="1">
 
+- **24 Dec 2026** — Our discussion paper *Discussion of "Hypothesis Testing for Treatment Effect Heterogeneity via an Adaptively Augmented Debiased Estimator"* is now published in [ASA Discoveries](https://www.tandfonline.com/journals/uasd20), joint work with [Annika Cleven](https://www.linkedin.com/in/annika-cleven/), [Xinyi Li](https://sites.google.com/view/li-xinyi), [Margaret Hoch](https://www.linkedin.com/in/molly-hoch/), [Keshav Saxena](https://www.linkedin.com/in/keshav-saxena-9494b6206/), [Matthew Egberg](https://www.med.unc.edu/pediatrics/people/matthew-egberg-md-mph-mmsc/), [Bryce Rowland](https://sph.unc.edu/adv_profile/bryce-rowland/), and [Michael R. Kosorok](https://mkosorok.web.unc.edu). [[Paper](https://www.tandfonline.com/doi/full/10.1080/30681618.2026.2722285)]
+
 - **10 Dec 2026** — Finished teaching my first full course, [STOR 155: Introduction to Data Models and Inference](/stor155fall2026/), an 8 AM section of 45 students, wrapping up with the final exam.
 
 - **09 Dec 2026** — Gave a talk on *Online V-Learning with Adaptive Longitudinal Data* (joint work with [Michael R. Kosorok](https://mkosorok.web.unc.edu)) at the [StatFin Joint Research Meeting 2026](https://statfin.cmi.ac.in/ISBIS2026/program.html), held at [Chennai Mathematical Institute](https://www.cmi.ac.in). [[Slides](/assets/files/talks/Online_V_Learning_StatFin2026.pdf)]

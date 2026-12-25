@@ -85,9 +85,9 @@ Each class's topic below is hyperlinked to that day's slides once they're posted
 |---|---|---|---|
 | 1 | Wed | 06 Jan | [Introduction and Syllabus](/assets/files/stor305spring2027/slides/class01.pdf) |
 | 2 | Fri | 08 Jan | [Break-Even Analysis](/assets/files/stor305spring2027/slides/class02.pdf) |
-| 3 | Mon | 11 Jan | [LP: Formulation](/assets/files/stor305spring2027/slides/class03.pdf) |
-| 4 | Wed | 13 Jan | [LP: Formulation](/assets/files/stor305spring2027/slides/class04.pdf) |
-| 5 | Fri | 15 Jan | [Graphical Solution of LPs](/assets/files/stor305spring2027/slides/class05.pdf) |
+| 3 | Mon | 11 Jan | [Linear Programming](/assets/files/stor305spring2027/slides/class03.pdf) |
+| 4 | Wed | 13 Jan | [Formulating LPs](/assets/files/stor305spring2027/slides/class04.pdf) |
+| 5 | Fri | 15 Jan | [Solving LPs Graphically](/assets/files/stor305spring2027/slides/class05.pdf) |
 | - | Mon | 18 Jan | *No class, MLK Day* |
 | 6 | Wed | 20 Jan | [Graphical Solution of LPs](/assets/files/stor305spring2027/slides/class06.pdf) |
 | 7 | Fri | 22 Jan | [Special Cases of LPs](/assets/files/stor305spring2027/slides/class07.pdf) |

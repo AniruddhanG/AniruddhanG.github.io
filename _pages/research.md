@@ -66,9 +66,10 @@ Current projects include work on **adaptive treatment policies** using online le
 
 <li markdown="1">
 
-*Discussion of "Hypothesis Testing for Treatment Effect Heterogeneity via an Adaptively Augmented Debiased Estimator"*, joint work with [Annika Clevens](https://www.linkedin.com/in/annika-cleven/), [Xinyi Li](https://sites.google.com/view/li-xinyi), [Margaret Hoch](https://www.linkedin.com/in/molly-hoch/), [Keshav Saxena](https://www.linkedin.com/in/keshav-saxena-9494b6206/), [Matthew Egberg](https://www.med.unc.edu/pediatrics/people/matthew-egberg-md-mph-mmsc/), [Bryce Rowland](https://sph.unc.edu/adv_profile/bryce-rowland/), and [Michael R. Kosorok](https://mkosorok.web.unc.edu) — accepted for publication in [ASA Discoveries](https://www.tandfonline.com/journals/uasd20).
+*Discussion of "Hypothesis Testing for Treatment Effect Heterogeneity via an Adaptively Augmented Debiased Estimator"*, joint work with [Annika Clevens](https://www.linkedin.com/in/annika-cleven/), [Xinyi Li](https://sites.google.com/view/li-xinyi), [Margaret Hoch](https://www.linkedin.com/in/molly-hoch/), [Keshav Saxena](https://www.linkedin.com/in/keshav-saxena-9494b6206/), [Matthew Egberg](https://www.med.unc.edu/pediatrics/people/matthew-egberg-md-mph-mmsc/), [Bryce Rowland](https://sph.unc.edu/adv_profile/bryce-rowland/), and [Michael R. Kosorok](https://mkosorok.web.unc.edu) — published in [ASA Discoveries](https://www.tandfonline.com/journals/uasd20).
 
 <div class="paper-links">
+<a class="paper-box" href="https://www.tandfonline.com/doi/full/10.1080/30681618.2026.2722285" target="_blank" rel="noopener">Paper ↗</a>
 <button type="button" class="paper-box" aria-expanded="false" aria-controls="abstract-box-asa-discoveries" onclick="toggleBox('abstract-box-asa-discoveries', this)">Abstract</button>
 </div>
 
